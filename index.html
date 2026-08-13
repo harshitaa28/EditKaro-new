@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editkaro.in | Premium Video Editing Agency</title>
+    
+    <!-- Premium, modern typography links -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+ 
+    <link rel="stylesheet" href="style.css">
+   <script src="script.js" defer></script>
+   
+</head>
+<body>
+ 
+    <header>
+        <div class="container">
+            <div class="header-wrap">
+                <a href="#" class="logo">
+                    Editkaro<span>.in</span>
+                </a>
+                <nav>
+                    <a href="#work" class="nav-link">Our Portfolio</a>
+                    <a href="#process" class="nav-link">How It Works</a>
+                    <a href="#contact" class="nav-link">Get A Quote</a>
+                </nav>
+                <a href="#contact" class="cta-btn">Start Project</a>
+            </div>
+        </div>
+    </header>
+ 
+    <main>
+ 
+        <section class="hero">
+            <div class="container">
+                <h1>High-Impact Video Editing <br><span class="highlight-text">Built to Grow Brands.</span></h1>
+                <p>We deliver clean, pacing-optimized, and professionally colored edits that hook viewers and hold retention from start to finish.</p>
+            </div>
+        </section>
+ 
+        <!-- SIMPLE ROADMAP PROCESS -->
+        <section id="process" class="process-section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Our Simple Process</h2>
+                    <p>Three straightforward steps to take your footage from rough cuts to absolute premium finish.</p>
+                </div>
+ 
+                <div class="process-grid">
+                    <div class="process-step">
+                        <span class="step-num">Step 1</span>
+                        <h3 class="step-title">Upload Footage</h3>
+                        <p class="step-desc">Drop your raw recorded files and reference style links directly into our secure folder.</p>
+                    </div>
+                    <div class="process-step">
+                        <span class="step-num">Step 2</span>
+                        <h3 class="step-title">Expert Editing</h3>
+                        <p class="step-desc">Our expert editing team structures the narrative, refines the pacing, tunes audio, and grades the colors.</p>
+                    </div>
+                    <div class="process-step">
+                        <span class="step-num">Step 3</span>
+                        <h3 class="step-title">Direct Delivery</h3>
+                        <p class="step-desc">Receive your polished high-definition, export-ready file, completely optimized for social media feeds.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+ 
+        <!-- PORTFOLIO SECTION -->
+        <section id="work" class="portfolio-section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Our Edited Work</h2>
+                    <p>Select a category below to see actual client editing examples.</p>
+                </div>
+ 
+                <!-- Beautiful dynamic categorizer tags -->
+                <div class="filters">
+                    <button onclick="applyPortfolioFilter('all')" id="f-all" class="filter-btn active">All Projects</button>
+                    <button onclick="applyPortfolioFilter('shorts')" id="f-shorts" class="filter-btn">Shorts & Reels</button>
+                    <button onclick="applyPortfolioFilter('gaming')" id="f-gaming" class="filter-btn">Gaming Edits</button>
+                    <button onclick="applyPortfolioFilter('sports')" id="f-sports" class="filter-btn">Sports Montages</button>
+                    <button onclick="applyPortfolioFilter('ads')" id="f-ads" class="filter-btn">eCommerce Ads</button>
+                    <button onclick="applyPortfolioFilter('documentary')" id="f-documentary" class="filter-btn">Documentary Style</button>
+                </div>
+ 
+                <!-- Dynamic Grid container -->
+                <div class="work-grid" id="work-grid">
+                    <!-- Cards will be populated by JavaScript dynamically -->
+                </div>
+ 
+                <!-- Empty layout fallback condition -->
+                <div id="grid-empty" class="empty-state hidden">
+                    <p>No project cuts match this filter choice. Try another category option!</p>
+                </div>
+            </div>
+        </section>
+ 
+        <!-- INTAKE CONSULTATION FORM -->
+        <section id="contact" class="form-section">
+            <div class="container">
+                <div class="form-wrap">
+                    <div class="section-title">
+                        <h2>Work With Us</h2>
+                        <p>Tell us brief details about your editing project. We will return a custom quote estimate within 24 hours.</p>
+                    </div>
+ 
+                    <form id="quote-form" onsubmit="submitIntakeForm(event)">
+                        <div class="form-group">
+                            <label class="form-label" for="user-name">Your Name</label>
+                            <input type="text" id="user-name" required placeholder="What should we call you?" class="form-input">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="user-email">Email Address</label>
+                            <input type="email" id="user-email" required placeholder="Where should we send your pricing?" class="form-input">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="project-type">Video Format</label>
+                            <select id="project-type" class="form-select">
+                                <option value="shorts">Reels / Shorts (Vertical)</option>
+                                <option value="youtube">YouTube Video (Horizontal)</option>
+                                <option value="ads">eCommerce Product Promo</option>
+                                <option value="other">Gaming or Sports Compilation</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="project-details">Project Description</label>
+                            <textarea id="project-details" rows="4" required placeholder="Tell us about your style reference, target audience, or channel..." class="form-textarea"></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Send My Request</button>
+                    </form>
+ 
+                    <div id="form-success" class="success-box hidden">
+                        ✓ Form Sent Successfully! Thank you. Our team will review your project and email you custom pricing options very soon.
+                    </div>
+                </div>
+            </div>
+        </section>
+ 
+    </main>
+ 
+    <!-- LIGHTBOX MODAL STREAM PLAYER -->
+    <div id="video-lightbox" class="lightbox" onclick="closeVideoLightbox(event)">
+        <div class="lightbox-panel" onclick="event.stopPropagation()">
+            <button class="lightbox-close" onclick="closeVideoLightbox(event)" aria-label="Close Screen Playback Panel">✕</button>
+            <div class="lightbox-player">
+                <video id="lightbox-stream" controls playsinline muted></video>
+            </div>
+            <div class="lightbox-meta">
+                <h3 id="lightbox-title" class="lightbox-title">Video Title</h3>
+                <p id="lightbox-desc" class="lightbox-desc">Video details and specs statement.</p>
+            </div>
+        </div>
+    </div>
+ 
+    <footer>
+        <div class="container">
+            <div class="footer-wrap">
+                <div>
+                    <strong>Editkaro.in</strong> — Premium Video Post-Production
+                </div>
+                <div>
+                    &copy; 2026 Editkaro.in. All rights reserved.
+                </div>
+            </div>
+        </div>
+    </footer>
+ 
+    
+    
+</body>
+</html>
+ 
